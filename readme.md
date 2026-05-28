@@ -6,7 +6,7 @@ git config --list
 # ini dilakukan hanya sekali
 git init
 
-# ini dilakukan berkali-kali
+# ini dilakukan berkali-kali untuk save file kemudian di upload
 
 (save)
 git add readme.md  <--- ini repot
@@ -25,3 +25,6 @@ git commit -m "message baru" --amend
 
 # untuk menggiring atau mengupload kodenya 
 git push -u origin main
+
+# untuk mengcopy file dari github
+git clone (hasil copy paste url dari github)
