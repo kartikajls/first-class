@@ -28,3 +28,13 @@ git push -u origin main
 
 # untuk mengcopy file dari github
 git clone (hasil copy paste url dari github)
+
+# untuk menarik file dari github
+git pull
+
+git branch
+
+git checkout -b fitur-baru
+
+# pindah ke branch
+git checkout main
