@@ -19,3 +19,9 @@ git status
 
 # ini akan dipakai untuk melihat udah simpen apa aja
 git log
+
+# semisal ada yg salah massage commit
+git commit -m "message baru" --amend
+
+# untuk menggiring atau mengupload kodenya 
+git push -u origin main
